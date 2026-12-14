@@ -29,6 +29,4 @@ The generators default to TheSportsDB's free key (`123`). A paid key can be stor
 
 The `Sports data` workflow automatically refreshes scores every 15 minutes and rebuilds the rolling feed daily. Manual full and score-only runs are also available. Successful runs commit generated JSON here for the app to read. With the free key, football uses the limited next/previous event endpoints; full seasons, tables, and premium live scores are unavailable. Wrestling uses the free tier's day-by-day event lookup. See [source and data-use notes](docs/sources.md).
 
-## Source code and data attribution
 
-The generator code is ported from [homelessbrian/nuvio-data](https://github.com/homelessbrian/nuvio-data), with verbal reuse permission relayed by the Specta repository owner. See [the port record](docs/upstream-port.md) for source files and changes. Event and competition data come from their respective providers and remain subject to those providers' terms; code reuse permission does not grant rights to republish provider data.
