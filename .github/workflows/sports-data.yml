@@ -3,7 +3,7 @@ name: Sports data
 on:
   schedule:
     - cron: '*/15 * * * *'
-    - cron: '15 9 * * *'
+    - cron: '22 9 * * *'
   workflow_dispatch:
     inputs:
       mode:
@@ -11,10 +11,6 @@ on:
         type: choice
         options: [full, scores]
         default: full
-      publish:
-        description: Commit generated provider data to this public repository (requires source rights review)
-        type: boolean
-        default: false
 
 permissions:
   contents: write
@@ -25,14 +21,13 @@ concurrency:
 
 jobs:
   refresh:
-    if: github.event_name != 'schedule' || vars.PUBLISH_SPORTS_FEED == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 25
     env:
       TSDB_KEY: ${{ secrets.TSDB_KEY }}
       FOOTBALL_LEAGUES: ${{ vars.FOOTBALL_LEAGUES }}
       FOOTBALL_SKIP: ${{ vars.FOOTBALL_SKIP }}
-      OTHER_SPORTS: ${{ vars.OTHER_SPORTS }}
+      OTHER_SPORTS: ${{ vars.OTHER_SPORTS || 'on' }}
       OTHER_SKIP: ${{ vars.OTHER_SKIP }}
       FOOTBALL_LOGOS: ${{ vars.FOOTBALL_LOGOS }}
       WRESTLING_LOGOS: ${{ vars.WRESTLING_LOGOS }}
@@ -44,6 +39,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Require TheSportsDB key
+        if: env.TSDB_KEY == ''
+        run: |
+          echo "Add a paid TheSportsDB key as the TSDB_KEY repository secret before using this workflow."
+          exit 1
       - name: Select refresh mode
         id: mode
         shell: bash
@@ -66,7 +66,6 @@ jobs:
         if: steps.mode.outputs.value == 'full'
         run: python scripts/wrestling.py
       - name: Commit generated feed
-        if: (github.event_name == 'workflow_dispatch' && inputs.publish) || (github.event_name == 'schedule' && vars.PUBLISH_SPORTS_FEED == 'true')
         shell: bash
         run: |
           git config user.name "github-actions[bot]"
