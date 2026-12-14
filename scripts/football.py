@@ -1,30 +1,29 @@
 #!/usr/bin/env python3
 """
-Non-league football for the Specta Sports page: English leagues ESPN doesn't cover (the
-National League and the leagues below it), from TheSportsDB. Also the other team sports ESPN
-doesn't cover (rugby league, cricket, UK ice hockey, Gaelic games, netball): see OTHER below. The app only ever reads the files
-this writes, so your TheSportsDB key stays in this repo's secrets.
+Non-league football and additional sports for Specta, from TheSportsDB. With a paid key this
+includes selected seasons; with the public free key it uses the limited next/previous event
+endpoints. The app reads only the files this script writes, so a paid key can stay in Actions
+secrets.
 
 Two modes:
-  python scripts/football.py           Full: every chosen league's season (fixtures, results,
-                                       teams). Run once a day.
-  python scripts/football.py --scores  Scores: today's games only, for leagues with a game on.
-                                       Run every 15 minutes at match times.
+  python scripts/football.py           Full feed refresh. Paid key: seasons and tables. Free
+                                       key: the limited next/previous events for each league.
+  python scripts/football.py --scores  Refresh today's events for leagues with a game in the
+                                       active window. Run every 15 minutes at match times.
   python scripts/football.py --check   Check: reads everything the full run would and reports
                                        how good each league's data is, but writes nothing.
 
 Files written (only when something changed):
   football/index.json        The leagues and their teams (for Pick Your Teams).
-  football/<league id>.json  A league's games from six weeks ago to the end of the season, and its
-                             table (when TheSportsDB has one), for the app's Tables page.
+  football/<league id>.json  Games for one league and, with a paid key, its table.
 
 Settings (Settings > Secrets and variables > Actions):
-  TSDB_KEY            Secret. Your TheSportsDB key. Needed: the free key can't read whole seasons.
+  TSDB_KEY            Optional secret. Defaults to free key 123; a paid key adds full seasons,
+                      tables, and live scores.
   FOOTBALL_LEAGUES    Variable, optional. Extra TheSportsDB league ids to include, e.g. "4500,4501".
   FOOTBALL_SKIP       Variable, optional. League ids to leave out.
   OTHER_SPORTS        Variable. "on" adds the other sports (OTHER) to the files the app reads.
-                      Off until you set it, so you can run --check first, and so app versions from
-                      before other sports were supported don't list them as football.
+                      The repo workflow enables this by default; set to "off" to disable.
   OTHER_SKIP          Variable, optional. League ids from OTHER to leave out.
   FOOTBALL_LOGOS      Variable, optional. League ids whose club badges you've checked the licence
                       of, or "all". Badges are left out otherwise (the app shows a coloured tile).
