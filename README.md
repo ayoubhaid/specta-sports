@@ -1,51 +1,34 @@
-# Specta Sports Data
+# Specta Sports
 
-Specta-owned contracts and generation pipeline for sports schedules and event data consumed by Specta apps.
+Sports schedule generators and feed files for the Specta app. The initial generators are a direct port of the working Nuvio Data scripts, adapted for Specta and kept in their existing JSON format so the app's current parser can consume them.
 
-This repository is the home for the **feed format, normalization, and publishing workflow**. It is being set up to replace Specta's dependency on sports JSON hosted by `homelessbrian/nuvio-data`.
+## Feeds
 
-## Data ownership and sources
+| Path | Contents |
+|---|---|
+| `football/index.json` | Supported football and additional sports leagues, teams, and source IDs |
+| `football/<league-id>.json` | Fixtures, results, and standings where available |
+| `wrestling.json` | Wrestling and boxing event schedule |
 
-Owning this repository does not automatically grant rights to redistribute data from another provider. Before a source is used to publish a downloadable feed, record its terms, attribution requirements, caching limits, and redistribution rights in [docs/sources.md](docs/sources.md).
+These paths mirror the legacy Nuvio feed paths. The app still uses its existing feed URL until Specta has a populated feed and the integration is deliberately switched.
 
-Do not commit provider API keys, private caches, images, or bulk provider payloads. Keep source-specific credentials in GitHub Actions secrets. Publish only data that is permitted for this delivery model.
+## Run locally
 
-The repository currently contains the v1 contract and a normalizer for reviewed, normalized event inputs. **It does not yet fetch provider data or publish a live feed.** The Android app will not be switched to this feed until an authorized source adapter generates useful, validated data.
-
-## Feed contract
-
-The versioned public endpoints will be:
-
-- `public/v1/manifest.json`
-- `public/v1/events.json`
-
-The manifest identifies the schema version, generation time, event count, and source names. Events use stable IDs and normalized sport, competition, participant, time, and state fields. See [schemas/v1](schemas/v1/).
-
-## Build a reviewed input file
-
-Python 3.10+, standard library only:
+Python 3.10+ and the standard library are sufficient.
 
 ```sh
-python scripts/build_feed.py --source examples/events.input.example.json --output /tmp/specta-sports-feed
+TSDB_KEY=your_key python scripts/football.py
+TSDB_KEY=your_key python scripts/wrestling.py
 ```
 
-The example is synthetic and must not be published as sports data. The generator rejects empty feeds and duplicate event IDs, normalizes timestamps to UTC, then writes `events.json` and `manifest.json` using atomic file replacement. Real source adapters and feed-schema validation are still to be added.
+For a quick score refresh, run `python scripts/football.py --scores`. To inspect source coverage without writing files, run `python scripts/football.py --check`.
 
-## Repository layout
+The generators accept `TSDB_KEY`. Optional GitHub Actions variables are documented in each script header (`FOOTBALL_LEAGUES`, `FOOTBALL_SKIP`, `OTHER_SPORTS`, `OTHER_SKIP`, `FOOTBALL_LOGOS`, `WRESTLING_LOGOS`, and `WRESTLING_LEAGUES`). Keep credentials in Actions secrets; never commit them.
 
-- `schemas/`: versioned JSON Schema contracts.
-- `sources/`: reviewed, permitted source inputs or source configuration.
-- `scripts/`: normalizers and feed validation/build tools.
-- `public/`: generated, app-readable feed output only.
-- `.github/workflows/`: validation and scheduled/manual publishing automation, to be added with the first approved source adapter.
-- `docs/sources.md`: provider inventory, permitted use, attribution, and coverage.
+## GitHub Actions
 
-A failed or incomplete refresh must never replace the last known-good feed.
+The `Sports data` workflow supports manual full and score-only runs and scheduled refreshes. It does not publish generated provider data by default. Review [source and data-use notes](docs/sources.md) and enable the workflow's publication input only after the selected provider terms have been reviewed for public redistribution.
 
-## Rollout
+## Source code and data attribution
 
-1. Establish data rights for each coverage gap, starting with non-league football and wrestling/boxing currently downloaded from the Nuvio data files.
-2. Add adapters for sources that may be used to publish a public feed; record coverage and update freshness.
-3. Validate generated output and publish atomically with a freshness manifest.
-4. Integrate Specta's app with the new endpoints, retaining local cache and stale-feed fallback.
-5. Remove the old Nuvio-hosted URLs only after the replacement feeds have been verified in the app.
+The generator code is ported from [homelessbrian/nuvio-data](https://github.com/homelessbrian/nuvio-data), with verbal reuse permission relayed by the Specta repository owner. See [the port record](docs/upstream-port.md) for source files and changes. Event and competition data come from their respective providers and remain subject to those providers' terms; code reuse permission does not grant rights to republish provider data.

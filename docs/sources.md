@@ -1,26 +1,16 @@
-# Sports data sources and publishing review
+# Source inventory and publishing controls
 
-Track each source Specta uses. A source is **not publishable** until its intended use has been reviewed for this repository's public, downloadable feed.
+## Current generators
 
-## Review record
+| Source | Used by | Data in generated files | Status |
+|---|---|---|---|
+| TheSportsDB | `scripts/football.py`, `scripts/wrestling.py` | League metadata, teams, schedules, scores, standings, and event metadata | Generator ported; review current plan terms and public redistribution rights before publishing generated files |
+| Wikipedia | `scripts/zuffa.py` | Zuffa Boxing card dates, headliners, and bout summaries supplementing TheSportsDB | Used by the wrestling/boxing generator; review applicable reuse and attribution requirements before public feed publishing |
 
-| Source / provider | Intended use | Cache limits | Public redistribution allowed? | Images / marks | Attribution | Status |
-|---|---|---|---|---|---|---|
-| ESPN public endpoints | Candidate for event schedules and scores already consumed by the app | Confirm applicable terms before feed publishing | Not reviewed for this feed | Exclude provider images by default | To be recorded | Not approved |
-| sporting-events.org | Candidate fixture dates for competitions without ESPN coverage | Confirm source terms | Not reviewed for this feed | Exclude | To be recorded | Not approved |
-| TheSportsDB | Candidate only if its current plan and terms permit Specta's app and public feed delivery | Subject to provider plan | Not approved for public bulk feed | Image rights are separate | To be recorded | Not approved |
-| TheSportsDB-derived Nuvio files | Existing legacy dependency; not a first-party source | Do not treat repository ownership as data ownership | Do not copy into this feed without rights review | Do not copy | Preserve provenance | Migration pending |
+The scripts preserve source attribution in their generated metadata and output summaries. Team badges and league logos are filtered by the source scripts and should only be enabled after checking the relevant image rights.
 
-## Approval checklist
+## Publishing rule
 
-Before enabling a provider adapter or publishing its data, record:
+The repository is public. Generated JSON committed here is publicly downloadable. Code reuse permission from the Nuvio repository owner covers the generator code as relayed by the Specta owner; it does not establish redistribution rights for TheSportsDB or Wikipedia content. The GitHub Actions workflow therefore defaults to generating without committing output. Enable `publish` only after recording the specific provider terms and permitted use here.
 
-- Canonical API or dataset URL and the specific endpoints used.
-- Provider terms and plan that cover the intended app use.
-- Whether caching, transformation, redistribution, and public downloads are permitted.
-- Rate limits, update frequency, and retention rules.
-- Required source attribution and separate image/logo rights.
-- Which fields Specta actually consumes.
-- Failure behavior and last-known-good retention.
-
-Do not publish credentials, private cache files, raw responses, or artwork. If a provider allows display in Specta but not public redistribution, the data needs a protected delivery design or must remain out of this public feed.
+Before enabling public publishing, record the provider plan and terms URL, permitted caching and transformation, redistribution conditions, required attribution, rate limits, image rights, and the approved feed fields. Do not commit credentials, raw response caches, or artwork.
