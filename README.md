@@ -10,7 +10,7 @@ Sports schedule generators and feed files for the Specta app. The initial genera
 | `football/<league-id>.json` | Fixtures, results, and standings where available |
 | `wrestling.json` | Wrestling and boxing event schedule |
 
-These paths mirror the legacy Nuvio feed paths. The app still uses its existing feed URL until Specta has a populated feed and the integration is deliberately switched.
+These paths preserve the format the Specta app already understands. The app code now points to this repository; installed versions continue using their bundled URL until an updated app build is installed.
 
 ## Run locally
 
@@ -23,11 +23,11 @@ TSDB_KEY=your_key python scripts/wrestling.py
 
 For a quick score refresh, run `python scripts/football.py --scores`. To inspect source coverage without writing files, run `python scripts/football.py --check`.
 
-The generators accept `TSDB_KEY`. Optional GitHub Actions variables are documented in each script header (`FOOTBALL_LEAGUES`, `FOOTBALL_SKIP`, `OTHER_SPORTS`, `OTHER_SKIP`, `FOOTBALL_LOGOS`, `WRESTLING_LOGOS`, and `WRESTLING_LEAGUES`). Keep credentials in Actions secrets; never commit them.
+The generators default to TheSportsDB's free key (`123`). A paid key can be stored in the `TSDB_KEY` Actions secret to unlock full season feeds. Optional Actions variables are documented in each script header (`FOOTBALL_LEAGUES`, `FOOTBALL_SKIP`, `OTHER_SPORTS`, `OTHER_SKIP`, `FOOTBALL_LOGOS`, `WRESTLING_LOGOS`, and `WRESTLING_LEAGUES`). Never commit credentials.
 
 ## GitHub Actions
 
-The `Sports data` workflow supports manual full and score-only runs and scheduled refreshes. It does not publish generated provider data by default. Review [source and data-use notes](docs/sources.md) and enable the workflow's publication input only after the selected provider terms have been reviewed for public redistribution.
+The `Sports data` workflow automatically refreshes scores every 15 minutes and rebuilds the rolling feed daily. Manual full and score-only runs are also available. Successful runs commit generated JSON here for the app to read. With the free key, football uses the limited next/previous event endpoints; full seasons, tables, and premium live scores are unavailable. Wrestling uses the free tier's day-by-day event lookup. See [source and data-use notes](docs/sources.md).
 
 ## Source code and data attribution
 

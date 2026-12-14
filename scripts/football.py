@@ -349,9 +349,7 @@ def find_other(summary):
 def full_run():
     summary = ["## " + ("Check: TheSportsDB data (nothing written)" if CHECK else "Non-league football and other sports (full)"), ""]
     if FREE:
-        summary.append("No TSDB_KEY secret: the free key can't read whole seasons, so nothing was done.")
-        log(summary[-1])
-        return summary
+        summary.append("Free-key mode: using TheSportsDB's limited next and previous event windows; full seasons and tables are not available.")
     now = dt.datetime.utcnow()
     today = now.date()
     keep_from = (now - dt.timedelta(days=KEEP_DAYS_BACK)).strftime("%Y-%m-%d")
@@ -371,17 +369,20 @@ def full_run():
         name = info.get("strLeague") or name or lid
         season = (info.get("strCurrentSeason") or "").strip() or season_now(today)
         log("Reading %s (%s), season %s..." % (name, lid, season))
-        rows = (get("eventsseason.php?id=%s&s=%s" % (lid, urllib.parse.quote(season))) or {}).get("events") or []
-        # TheSportsDB's "current season" isn't always moved on (several divisions still said
-        # 2025-2026 in October 2026): nothing there, try the next season.
-        nxt_season = season_after(season)
-        if not rows and nxt_season and nxt_season[:4] <= str(today.year):
-            rows = (get("eventsseason.php?id=%s&s=%s" % (lid, urllib.parse.quote(nxt_season))) or {}).get("events") or []
-            if rows:
-                season = nxt_season
-        if not rows:
+        if FREE:
             rows = ((get("eventspastleague.php?id=%s" % lid) or {}).get("events") or []) + \
                    ((get("eventsnextleague.php?id=%s" % lid) or {}).get("events") or [])
+        else:
+            rows = (get("eventsseason.php?id=%s&s=%s" % (lid, urllib.parse.quote(season))) or {}).get("events") or []
+            # TheSportsDB's current season can lag the active season: try the next season too.
+            nxt_season = season_after(season)
+            if not rows and nxt_season and nxt_season[:4] <= str(today.year):
+                rows = (get("eventsseason.php?id=%s&s=%s" % (lid, urllib.parse.quote(nxt_season))) or {}).get("events") or []
+                if rows:
+                    season = nxt_season
+            if not rows:
+                rows = ((get("eventspastleague.php?id=%s" % lid) or {}).get("events") or []) + \
+                       ((get("eventsnextleague.php?id=%s" % lid) or {}).get("events") or [])
         events = {}
         for e in rows:
             ev = norm_event(e, now, minutes)
@@ -426,7 +427,7 @@ def full_run():
         else:
             verdict = "good"
         # The table (one request): for the app's Tables page.
-        table_rows = read_table(lid, season, use_logos) if events else []
+        table_rows = read_table(lid, season, use_logos) if events and not FREE else []
         # Off season: did last season have proper data? (Check only: one more request.)
         before = last_season_note(lid, season, now, minutes) if CHECK and not upcoming else ""
         row = "| %s | %s | %s | %s | %d | %d | %d | %s | %s | %s | %s | %s | %s |" % (
@@ -466,8 +467,7 @@ def full_run():
 def scores_run():
     summary = ["## Non-league football (scores)", ""]
     if FREE:
-        summary.append("No TSDB_KEY secret: skipped.")
-        return summary
+        summary.append("Free-key mode: refreshing today's events for leagues with games in the active window.")
     path = os.path.join(OUT_DIR, "index.json")
     if not os.path.exists(path):
         summary.append("No football/index.json yet: run the full update first.")
@@ -508,7 +508,7 @@ def scores_run():
                 ev = norm_event(e, now, length.get(lid, 115))
                 if ev:
                     updates[ev["id"]] = ev
-    live = get("", v2=True) or {}
+    live = (get("", v2=True) or {}) if not FREE else {}
     live_rows = live.get("livescore") or live.get("events") or []
     n_live = 0
     for e in live_rows:
