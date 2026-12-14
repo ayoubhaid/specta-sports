@@ -24,7 +24,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 25
     env:
-      TSDB_KEY: ${{ secrets.TSDB_KEY }}
+      TSDB_KEY: ${{ secrets.TSDB_KEY || '123' }}
       FOOTBALL_LEAGUES: ${{ vars.FOOTBALL_LEAGUES }}
       FOOTBALL_SKIP: ${{ vars.FOOTBALL_SKIP }}
       OTHER_SPORTS: ${{ vars.OTHER_SPORTS || 'on' }}
@@ -39,11 +39,6 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Require TheSportsDB key
-        if: env.TSDB_KEY == ''
-        run: |
-          echo "Add a paid TheSportsDB key as the TSDB_KEY repository secret before using this workflow."
-          exit 1
       - name: Select refresh mode
         id: mode
         shell: bash
