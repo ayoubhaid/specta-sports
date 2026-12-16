@@ -23,7 +23,18 @@
    "venue": "ESPN Wide World of Sports Complex",
    "city": "Lake Buena Vista, Florida",
    "country": "United States",
-   "about": null
+   "about": "Non Title Match Liv Morgan vs. Kelani Jordan Non Title Tag Team Match Je'Von Evans & Penta vs. Ultranueva (Noam Dar & Romeo Moreno) Non Title Match Charlotte Flair vs. Izzi Dame Singles Match Kevin Owens vs. Shiloh Hill Tag Team Match WrenQCC (Kendal Grey & Wren Sinclair) vs. Fatal Influence (Fallon Henley & Lainey Reid) (w/Jacy Jayne) Singles Match Cody Rhodes vs. Zilla Fatu"
+  },
+  {
+   "id": "2650033",
+   "league": "wwe",
+   "name": "NXT #868",
+   "start": "2026-12-16T01:00:00Z",
+   "hasTime": true,
+   "venue": "WWE Performance Center",
+   "city": "Orlando, Florida",
+   "country": "United States",
+   "about": "Dark Match Gianna Capri vs. Layla Diggs Dark Match Tavion Heights vs. Kale Dixon (w/Alix Brooks) Singles Match Lizzy Rain vs. Kali Armstrong Six Man Tag Team Match Ultranueva (Noam Dar & Romeo Moreno) & Zilla Fatu vs. The Vanity Project (Brad Baylor, Jackson Drake & Ricky Smokes) (w/Myka Lockwood) Singles Match EK Prosper vs."
   },
   {
    "id": "2626996",
@@ -40,7 +51,7 @@
    "id": "2646979",
    "league": "wwe",
    "name": "SmackDown #1426",
-   "start": "2026-12-18T00:00:00Z",
+   "start": "2026-12-19T01:00:00Z",
    "hasTime": true,
    "venue": "PeoplesBank Arena",
    "city": "Hartford, Connecticut",
@@ -81,5 +92,5 @@
    "about": null
   }
  ],
- "generated": "2026-12-16T04:36:13Z"
+ "generated": "2026-12-16T19:41:48Z"
 }
