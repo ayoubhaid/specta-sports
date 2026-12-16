@@ -1,8 +1,8 @@
 {
  "source": "TheSportsDB (thesportsdb.com)",
  "window": {
-  "from": "2026-12-13",
-  "to": "2026-12-28"
+  "from": "2026-12-15",
+  "to": "2026-12-30"
  },
  "leagues": [
   {
@@ -15,32 +15,21 @@
  ],
  "events": [
   {
-   "id": "2646977",
+   "id": "2649987",
    "league": "wwe",
-   "name": "NXT TLC Tables Ladders and Chairs",
-   "start": "2026-12-13T00:00:00Z",
+   "name": "RAW #1752 John Cena Classic",
+   "start": "2026-12-15T01:00:00Z",
    "hasTime": true,
-   "venue": "WWE Performance Center",
-   "city": "Orlando, Florida",
+   "venue": "ESPN Wide World of Sports Complex",
+   "city": "Lake Buena Vista, Florida",
    "country": "United States",
-   "about": "WWE NXT Tag Team Title Triple Threat Tables, Ladders & Chairs Match The Vanity Project (Brad Baylor & Ricky Smokes) (c) vs. Hank And Tank (Hank Walker & Tank Ledger) vs. Ultranueva (Noam Dar & Romeo Moreno) Singles Match Thea Hail vs. Chantel Monroe WWE NXT North American Title Match Jackson Drake (w/Brad Baylor, Myka Lockwood & Ricky Smokes) (c) vs."
-  },
-  {
-   "id": "2624426",
-   "league": "wwe",
-   "name": "RAW #1751",
-   "start": "2026-12-14T12:00:00Z",
-   "hasTime": true,
-   "venue": "RAC Arena",
-   "city": "Perth, Western Australia",
-   "country": "Australia",
-   "about": "Tag Team Match Kendal Grey & Wren Sinclair vs. Fatal Influence (Fallon Henley & Lainey Reid) (w/Jacy Jayne) Non Title Tag Team Match Noam Dar & Romeo Moreno vs. Je'Von Evans & Penta Singles Match Charlotte Flair vs. Izzi Dame Singles Match Kevin Owens vs. Shiloh Hill Non Title Match Liv Morgan vs. Kelani Jordan Singles Match Cody Rhodes vs. Zilla Fatu"
+   "about": null
   },
   {
    "id": "2626996",
    "league": "wwe",
    "name": "Worlds Collide Doomsday",
-   "start": "2026-12-16T00:00:00Z",
+   "start": "2026-12-17T00:00:00Z",
    "hasTime": true,
    "venue": "ESPN Wide World of Sports Complex",
    "city": "Kissimmee, Florida",
@@ -92,5 +81,5 @@
    "about": null
   }
  ],
- "generated": "2026-12-14T21:06:43Z"
+ "generated": "2026-12-16T04:36:13Z"
 }
