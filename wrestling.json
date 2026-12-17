@@ -1,8 +1,8 @@
 {
  "source": "TheSportsDB (thesportsdb.com)",
  "window": {
-  "from": "2026-12-15",
-  "to": "2026-12-30"
+  "from": "2026-12-16",
+  "to": "2026-12-31"
  },
  "leagues": [
   {
@@ -14,17 +14,6 @@
   }
  ],
  "events": [
-  {
-   "id": "2649987",
-   "league": "wwe",
-   "name": "RAW #1752 John Cena Classic",
-   "start": "2026-12-15T01:00:00Z",
-   "hasTime": true,
-   "venue": "ESPN Wide World of Sports Complex",
-   "city": "Lake Buena Vista, Florida",
-   "country": "United States",
-   "about": "Non Title Match Liv Morgan vs. Kelani Jordan Non Title Tag Team Match Je'Von Evans & Penta vs. Ultranueva (Noam Dar & Romeo Moreno) Non Title Match Charlotte Flair vs. Izzi Dame Singles Match Kevin Owens vs. Shiloh Hill Tag Team Match WrenQCC (Kendal Grey & Wren Sinclair) vs. Fatal Influence (Fallon Henley & Lainey Reid) (w/Jacy Jayne) Singles Match Cody Rhodes vs. Zilla Fatu"
-  },
   {
    "id": "2650033",
    "league": "wwe",
@@ -92,5 +81,5 @@
    "about": null
   }
  ],
- "generated": "2026-12-16T19:41:48Z"
+ "generated": "2026-12-17T16:04:25Z"
 }
