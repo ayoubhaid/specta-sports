@@ -1,8 +1,8 @@
 {
  "source": "TheSportsDB (thesportsdb.com)",
  "window": {
-  "from": "2026-12-16",
-  "to": "2026-12-31"
+  "from": "2026-12-17",
+  "to": "2027-01-01"
  },
  "leagues": [
   {
@@ -15,17 +15,6 @@
  ],
  "events": [
   {
-   "id": "2650033",
-   "league": "wwe",
-   "name": "NXT #868",
-   "start": "2026-12-16T01:00:00Z",
-   "hasTime": true,
-   "venue": "WWE Performance Center",
-   "city": "Orlando, Florida",
-   "country": "United States",
-   "about": "Dark Match Gianna Capri vs. Layla Diggs Dark Match Tavion Heights vs. Kale Dixon (w/Alix Brooks) Singles Match Lizzy Rain vs. Kali Armstrong Six Man Tag Team Match Ultranueva (Noam Dar & Romeo Moreno) & Zilla Fatu vs. The Vanity Project (Brad Baylor, Jackson Drake & Ricky Smokes) (w/Myka Lockwood) Singles Match EK Prosper vs."
-  },
-  {
    "id": "2626996",
    "league": "wwe",
    "name": "Worlds Collide Doomsday",
@@ -34,7 +23,7 @@
    "venue": "ESPN Wide World of Sports Complex",
    "city": "Kissimmee, Florida",
    "country": "United States",
-   "about": null
+   "about": "Non Title Triple Threat Match Kevin Owens vs. La Parka vs. Myles Borne Mixed Fatal Four Way Tag Team Match Candice LeRae & Johnny Gargano vs. Charlotte Flair & Finn Balor vs. The Judgment Day (Dominik Mysterio & Liv Morgan) vs. The Vanity Project (Jackson Drake & Myka Lockwood) Non Title Triple Threat Tag Team Match Je'Von Evans & Penta vs. Hank And Tank (Hank Walker & Tank Ledger) vs."
   },
   {
    "id": "2646979",
@@ -59,6 +48,17 @@
    "about": null
   },
   {
+   "id": "2653273",
+   "league": "wwe",
+   "name": "NXT #869",
+   "start": "2026-12-22T00:00:00Z",
+   "hasTime": true,
+   "venue": "WWE Performance Center",
+   "city": "Orlando, Florida",
+   "country": "United States",
+   "about": "WWE NXT North American Title Match Jackson Drake (c) vs. Zilla Fatu Mixed Christmas Chaos Tag Team Match Lizzy Rain & Shiloh Hill vs. The Culling (Izzi Dame & Niko Vance) WWE NXT Title Match Grayson Waller (c) vs. Mason Rook WWE NXT Women's Title Match Kendal Grey (c) vs. Thea Hail"
+  },
+  {
    "id": "2646980",
    "league": "wwe",
    "name": "SmackDown #1427",
@@ -79,7 +79,29 @@
    "city": "Tampa, Florida",
    "country": "United States",
    "about": null
+  },
+  {
+   "id": "2653274",
+   "league": "wwe",
+   "name": "NXT #870",
+   "start": "2026-12-29T00:00:00Z",
+   "hasTime": true,
+   "venue": "WWE Performance Center",
+   "city": "Orlando",
+   "country": "Falkland Islands",
+   "about": "Singles Match Zaria vs. Kali Armstrong Tag Team Match Dorian Van Dux & Sean Legacy vs. BirthRight (Channing Lorenzo & Uriah Connors) WWE NXT Tag Team Title Match Ultranueva (Noam Dar & Romeo Moreno) (c) vs. The Vanity Project (Brad Baylor & Ricky Smokes) (w/Jackson Drake & Myka Lockwood) Last Man Standing Match Tony D'Angelo vs. Myles Borne"
+  },
+  {
+   "id": "2624427",
+   "league": "wwe",
+   "name": "SmackDown #1428",
+   "start": "2027-01-01T00:00:00Z",
+   "hasTime": true,
+   "venue": "Benchmark International Arena",
+   "city": "Tampa, Florida",
+   "country": "United States",
+   "about": null
   }
  ],
- "generated": "2026-12-17T16:04:25Z"
+ "generated": "2026-12-18T16:02:27Z"
 }
