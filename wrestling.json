@@ -1,8 +1,8 @@
 {
  "source": "TheSportsDB (thesportsdb.com)",
  "window": {
-  "from": "2026-12-17",
-  "to": "2027-01-01"
+  "from": "2026-12-18",
+  "to": "2027-01-02"
  },
  "leagues": [
   {
@@ -14,17 +14,6 @@
   }
  ],
  "events": [
-  {
-   "id": "2626996",
-   "league": "wwe",
-   "name": "Worlds Collide Doomsday",
-   "start": "2026-12-17T00:00:00Z",
-   "hasTime": true,
-   "venue": "ESPN Wide World of Sports Complex",
-   "city": "Kissimmee, Florida",
-   "country": "United States",
-   "about": "Non Title Triple Threat Match Kevin Owens vs. La Parka vs. Myles Borne Mixed Fatal Four Way Tag Team Match Candice LeRae & Johnny Gargano vs. Charlotte Flair & Finn Balor vs. The Judgment Day (Dominik Mysterio & Liv Morgan) vs. The Vanity Project (Jackson Drake & Myka Lockwood) Non Title Triple Threat Tag Team Match Je'Von Evans & Penta vs. Hank And Tank (Hank Walker & Tank Ledger) vs."
-  },
   {
    "id": "2646979",
    "league": "wwe",
@@ -103,5 +92,5 @@
    "about": null
   }
  ],
- "generated": "2026-12-18T16:02:27Z"
+ "generated": "2026-12-19T15:14:58Z"
 }
