@@ -1,8 +1,8 @@
 {
  "source": "TheSportsDB (thesportsdb.com)",
  "window": {
-  "from": "2026-12-18",
-  "to": "2027-01-02"
+  "from": "2026-12-20",
+  "to": "2027-01-04"
  },
  "leagues": [
   {
@@ -15,28 +15,6 @@
  ],
  "events": [
   {
-   "id": "2646979",
-   "league": "wwe",
-   "name": "SmackDown #1426",
-   "start": "2026-12-19T01:00:00Z",
-   "hasTime": true,
-   "venue": "PeoplesBank Arena",
-   "city": "Hartford, Connecticut",
-   "country": "United States",
-   "about": null
-  },
-  {
-   "id": "2646981",
-   "league": "wwe",
-   "name": "RAW #1753",
-   "start": "2026-12-21T00:00:00Z",
-   "hasTime": true,
-   "venue": "Capital One Arena",
-   "city": "Washington, District Of Columbia",
-   "country": "United States",
-   "about": null
-  },
-  {
    "id": "2653273",
    "league": "wwe",
    "name": "NXT #869",
@@ -46,6 +24,17 @@
    "city": "Orlando, Florida",
    "country": "United States",
    "about": "WWE NXT North American Title Match Jackson Drake (c) vs. Zilla Fatu Mixed Christmas Chaos Tag Team Match Lizzy Rain & Shiloh Hill vs. The Culling (Izzi Dame & Niko Vance) WWE NXT Title Match Grayson Waller (c) vs. Mason Rook WWE NXT Women's Title Match Kendal Grey (c) vs. Thea Hail"
+  },
+  {
+   "id": "2646981",
+   "league": "wwe",
+   "name": "RAW #1753",
+   "start": "2026-12-22T01:00:00Z",
+   "hasTime": true,
+   "venue": "Capital One Arena",
+   "city": "Washington, District Of Columbia",
+   "country": "United States",
+   "about": null
   },
   {
    "id": "2646980",
@@ -92,5 +81,5 @@
    "about": null
   }
  ],
- "generated": "2026-12-19T15:14:58Z"
+ "generated": "2026-12-21T19:23:58Z"
 }
