@@ -1,8 +1,8 @@
 {
  "source": "TheSportsDB (thesportsdb.com)",
  "window": {
-  "from": "2026-12-20",
-  "to": "2027-01-04"
+  "from": "2026-12-21",
+  "to": "2027-01-05"
  },
  "leagues": [
   {
@@ -15,26 +15,26 @@
  ],
  "events": [
   {
+   "id": "2646981",
+   "league": "wwe",
+   "name": "RAW #1753",
+   "start": "2026-12-22T00:00:00Z",
+   "hasTime": true,
+   "venue": "Capital One Arena",
+   "city": "Washington, District Of Columbia",
+   "country": "United States",
+   "about": "Eight Man Tag Team Match Je'Von Evans, Los Americanos (Bravo Americano & Rayo Americano) & Penta vs. The 946 (Bronco Nima, Carmelo Hayes, Cruz Montana & Lucien Price) Singles Match Becky Lynch vs. Roxanne Perez Singles Match Lyra Valkyria vs. Lola Vice Singles Match Royce Keys (w/Jaida Parker) vs. Solo Sikoa"
+  },
+  {
    "id": "2653273",
    "league": "wwe",
    "name": "NXT #869",
-   "start": "2026-12-22T00:00:00Z",
+   "start": "2026-12-23T01:00:00Z",
    "hasTime": true,
    "venue": "WWE Performance Center",
    "city": "Orlando, Florida",
    "country": "United States",
    "about": "WWE NXT North American Title Match Jackson Drake (c) vs. Zilla Fatu Mixed Christmas Chaos Tag Team Match Lizzy Rain & Shiloh Hill vs. The Culling (Izzi Dame & Niko Vance) WWE NXT Title Match Grayson Waller (c) vs. Mason Rook WWE NXT Women's Title Match Kendal Grey (c) vs. Thea Hail"
-  },
-  {
-   "id": "2646981",
-   "league": "wwe",
-   "name": "RAW #1753",
-   "start": "2026-12-22T01:00:00Z",
-   "hasTime": true,
-   "venue": "Capital One Arena",
-   "city": "Washington, District Of Columbia",
-   "country": "United States",
-   "about": null
   },
   {
    "id": "2646980",
@@ -45,7 +45,7 @@
    "venue": "Capital One Arena",
    "city": "Washington, District Of Columbia",
    "country": "United States",
-   "about": null
+   "about": "Singles Match Nia Jax (w/Lash Legend) vs. Tatum Paxley (w/Charlotte Flair) WWE Women's Title Match Tiffany Stratton (c) vs. Paige Very Naughty, Very Nice Street Fight Ricky Saints vs. Danhausen 12 Man Tag Team Match Cody Rhodes, Finn Balor, Kevin Owens, The Street Profits (Angelo Dawkins & Montez Ford) & Trick Williams vs."
   },
   {
    "id": "2624428",
@@ -56,7 +56,7 @@
    "venue": "Benchmark International Arena",
    "city": "Tampa, Florida",
    "country": "United States",
-   "about": null
+   "about": "Singles Match Ethan Page vs. Joe Hendry WWE World Tag Team Title Match Je'Von Evans & Penta (c) vs. The 946 (Carmelo Hayes & Cruz Montana)"
   },
   {
    "id": "2653274",
@@ -81,5 +81,5 @@
    "about": null
   }
  ],
- "generated": "2026-12-21T19:23:58Z"
+ "generated": "2026-12-22T17:08:16Z"
 }
