@@ -1,8 +1,8 @@
 {
  "source": "TheSportsDB (thesportsdb.com)",
  "window": {
-  "from": "2026-12-21",
-  "to": "2027-01-05"
+  "from": "2026-12-23",
+  "to": "2027-01-07"
  },
  "leagues": [
   {
@@ -14,17 +14,6 @@
   }
  ],
  "events": [
-  {
-   "id": "2646981",
-   "league": "wwe",
-   "name": "RAW #1753",
-   "start": "2026-12-22T00:00:00Z",
-   "hasTime": true,
-   "venue": "Capital One Arena",
-   "city": "Washington, District Of Columbia",
-   "country": "United States",
-   "about": "Eight Man Tag Team Match Je'Von Evans, Los Americanos (Bravo Americano & Rayo Americano) & Penta vs. The 946 (Bronco Nima, Carmelo Hayes, Cruz Montana & Lucien Price) Singles Match Becky Lynch vs. Roxanne Perez Singles Match Lyra Valkyria vs. Lola Vice Singles Match Royce Keys (w/Jaida Parker) vs. Solo Sikoa"
-  },
   {
    "id": "2653273",
    "league": "wwe",
@@ -81,5 +70,5 @@
    "about": null
   }
  ],
- "generated": "2026-12-22T17:08:16Z"
+ "generated": "2026-12-24T16:49:06Z"
 }
