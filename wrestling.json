@@ -1,8 +1,8 @@
 {
  "source": "TheSportsDB (thesportsdb.com)",
  "window": {
-  "from": "2026-12-23",
-  "to": "2027-01-07"
+  "from": "2026-12-24",
+  "to": "2027-01-08"
  },
  "leagues": [
   {
@@ -15,21 +15,10 @@
  ],
  "events": [
   {
-   "id": "2653273",
-   "league": "wwe",
-   "name": "NXT #869",
-   "start": "2026-12-23T01:00:00Z",
-   "hasTime": true,
-   "venue": "WWE Performance Center",
-   "city": "Orlando, Florida",
-   "country": "United States",
-   "about": "WWE NXT North American Title Match Jackson Drake (c) vs. Zilla Fatu Mixed Christmas Chaos Tag Team Match Lizzy Rain & Shiloh Hill vs. The Culling (Izzi Dame & Niko Vance) WWE NXT Title Match Grayson Waller (c) vs. Mason Rook WWE NXT Women's Title Match Kendal Grey (c) vs. Thea Hail"
-  },
-  {
    "id": "2646980",
    "league": "wwe",
    "name": "SmackDown #1427",
-   "start": "2026-12-25T00:00:00Z",
+   "start": "2026-12-26T01:00:00Z",
    "hasTime": true,
    "venue": "Capital One Arena",
    "city": "Washington, District Of Columbia",
@@ -70,5 +59,5 @@
    "about": null
   }
  ],
- "generated": "2026-12-24T16:49:06Z"
+ "generated": "2026-12-25T16:52:52Z"
 }
