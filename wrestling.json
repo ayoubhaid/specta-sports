@@ -1,8 +1,8 @@
 {
  "source": "TheSportsDB (thesportsdb.com)",
  "window": {
-  "from": "2026-12-27",
-  "to": "2027-01-11"
+  "from": "2026-12-28",
+  "to": "2027-01-12"
  },
  "leagues": [
   {
@@ -15,17 +15,6 @@
  ],
  "events": [
   {
-   "id": "2653274",
-   "league": "wwe",
-   "name": "NXT #870",
-   "start": "2026-12-29T00:00:00Z",
-   "hasTime": true,
-   "venue": "WWE Performance Center",
-   "city": "Orlando",
-   "country": "Falkland Islands",
-   "about": "Singles Match Zaria vs. Kali Armstrong Tag Team Match Dorian Van Dux & Sean Legacy vs. BirthRight (Channing Lorenzo & Uriah Connors) WWE NXT Tag Team Title Match Ultranueva (Noam Dar & Romeo Moreno) (c) vs. The Vanity Project (Brad Baylor & Ricky Smokes) (w/Jackson Drake & Myka Lockwood) Last Man Standing Match Tony D'Angelo vs. Myles Borne"
-  },
-  {
    "id": "2624428",
    "league": "wwe",
    "name": "RAW #1753",
@@ -35,6 +24,17 @@
    "city": "Tampa, Florida",
    "country": "United States",
    "about": "Singles Match Ethan Page vs. Joe Hendry WWE World Tag Team Title Match Je'Von Evans & Penta (c) vs. The 946 (Carmelo Hayes & Cruz Montana)"
+  },
+  {
+   "id": "2653274",
+   "league": "wwe",
+   "name": "NXT #870",
+   "start": "2026-12-30T01:00:00Z",
+   "hasTime": true,
+   "venue": "WWE Performance Center",
+   "city": "Orlando",
+   "country": "United States",
+   "about": "Singles Match Zaria vs. Kali Armstrong Tag Team Match Dorian Van Dux & Sean Legacy vs. BirthRight (Channing Lorenzo & Uriah Connors) WWE NXT Tag Team Title Match Ultranueva (Noam Dar & Romeo Moreno) (c) vs. The Vanity Project (Brad Baylor & Ricky Smokes) (w/Jackson Drake & Myka Lockwood) Last Man Standing Match Tony D'Angelo vs. Myles Borne"
   },
   {
    "id": "2624427",
@@ -48,5 +48,5 @@
    "about": null
   }
  ],
- "generated": "2026-12-28T20:21:59Z"
+ "generated": "2026-12-29T17:36:06Z"
 }
