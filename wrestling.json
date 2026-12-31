@@ -1,8 +1,8 @@
 {
  "source": "TheSportsDB (thesportsdb.com)",
  "window": {
-  "from": "2026-12-28",
-  "to": "2027-01-12"
+  "from": "2026-12-30",
+  "to": "2027-01-14"
  },
  "leagues": [
   {
@@ -15,17 +15,6 @@
  ],
  "events": [
   {
-   "id": "2624428",
-   "league": "wwe",
-   "name": "RAW #1753",
-   "start": "2026-12-29T01:00:00Z",
-   "hasTime": true,
-   "venue": "Benchmark International Arena",
-   "city": "Tampa, Florida",
-   "country": "United States",
-   "about": "Singles Match Ethan Page vs. Joe Hendry WWE World Tag Team Title Match Je'Von Evans & Penta (c) vs. The 946 (Carmelo Hayes & Cruz Montana)"
-  },
-  {
    "id": "2653274",
    "league": "wwe",
    "name": "NXT #870",
@@ -34,19 +23,63 @@
    "venue": "WWE Performance Center",
    "city": "Orlando",
    "country": "United States",
-   "about": "Singles Match Zaria vs. Kali Armstrong Tag Team Match Dorian Van Dux & Sean Legacy vs. BirthRight (Channing Lorenzo & Uriah Connors) WWE NXT Tag Team Title Match Ultranueva (Noam Dar & Romeo Moreno) (c) vs. The Vanity Project (Brad Baylor & Ricky Smokes) (w/Jackson Drake & Myka Lockwood) Last Man Standing Match Tony D'Angelo vs. Myles Borne"
+   "about": "WWE NXT Tag Team Title Match Ultranueva (Noam Dar & Romeo Moreno) (c) vs. The Vanity Project (Brad Baylor & Ricky Smokes) (w/Jackson Drake & Myka Lockwood) Singles Match Zaria vs. Kali Armstrong Tag Team Match Dorian Van Dux & Sean Legacy vs. BirthRight (Channing Lorenzo & Uriah Connors) (w/Arianna Grace, Charlie Dempsey & Lexis King) Last Man Standing Match Tony D'Angelo vs. Myles Borne"
   },
   {
    "id": "2624427",
    "league": "wwe",
    "name": "SmackDown #1428",
-   "start": "2027-01-01T00:00:00Z",
+   "start": "2027-01-02T01:00:00Z",
    "hasTime": true,
    "venue": "Benchmark International Arena",
    "city": "Tampa, Florida",
    "country": "United States",
+   "about": "WWE United States Title Match Damian Priest (c) vs. Rey Fenix Singles Match Akira Tozawa vs. Ricky Saints Singles Match Kit Wilson (w/The Miz) vs. Shiloh Hill Singles Match Gunther vs. Axiom (w/Nathan Frazer) WWE Women's United States Title Match Jacy Jayne (w/Fallon Henley & Lainey Reid) (c) vs."
+  },
+  {
+   "id": "2943085",
+   "league": "wwe",
+   "name": "RAW #1755",
+   "start": "2027-01-04T00:00:00Z",
+   "hasTime": true,
+   "venue": "Frost Bank Center",
+   "city": "San Antonio, Texas",
+   "country": "United States",
+   "about": "Singles Match Dragon Lee vs. Carmelo Hayes WWE Women's World Title Match Liv Morgan (c) vs. Bayley"
+  },
+  {
+   "id": "2943086",
+   "league": "wwe",
+   "name": "NXT #871",
+   "start": "2027-01-05T00:00:00Z",
+   "hasTime": true,
+   "venue": "WWE Performance Center",
+   "city": "Orlando, Florida",
+   "country": "United States",
+   "about": "Singles Match Thea Hail vs. Chantel Monroe Singles Match Elio LeFleur vs. EK Prosper Tag Team Match Cody Rhodes & Zilla Fatu vs. The Vanity Project (Brad Baylor & Ricky Smokes) WWE NXT Women's Title Best Two Out Of Three Falls Match Kendal Grey (c) vs. Kelani Jordan"
+  },
+  {
+   "id": "2943088",
+   "league": "wwe",
+   "name": "SmackDown #1429",
+   "start": "2027-01-08T00:00:00Z",
+   "hasTime": true,
+   "venue": "FedExForum",
+   "city": "Memphis, Tennessee",
+   "country": "United States",
    "about": null
+  },
+  {
+   "id": "2943094",
+   "league": "wwe",
+   "name": "RAW #1756",
+   "start": "2027-01-11T00:00:00Z",
+   "hasTime": true,
+   "venue": "United Center",
+   "city": "Chicago, Illinois",
+   "country": "United States",
+   "about": "WWE Women's Intercontinental Title Ladder Match (vacant) Lyra Valkyria vs. Lola Vice vs. ?? vs. ??? vs. ???"
   }
  ],
- "generated": "2026-12-29T17:36:06Z"
+ "generated": "2026-12-31T17:32:46Z"
 }
