@@ -1,8 +1,8 @@
 {
  "source": "TheSportsDB (thesportsdb.com)",
  "window": {
-  "from": "2026-12-30",
-  "to": "2027-01-14"
+  "from": "2026-12-31",
+  "to": "2027-01-15"
  },
  "leagues": [
   {
@@ -15,15 +15,15 @@
  ],
  "events": [
   {
-   "id": "2653274",
+   "id": "2943365",
    "league": "wwe",
-   "name": "NXT #870",
-   "start": "2026-12-30T01:00:00Z",
+   "name": "Main Event #744",
+   "start": "2026-12-31T01:00:00Z",
    "hasTime": true,
-   "venue": "WWE Performance Center",
-   "city": "Orlando",
+   "venue": null,
+   "city": null,
    "country": "United States",
-   "about": "WWE NXT Tag Team Title Match Ultranueva (Noam Dar & Romeo Moreno) (c) vs. The Vanity Project (Brad Baylor & Ricky Smokes) (w/Jackson Drake & Myka Lockwood) Singles Match Zaria vs. Kali Armstrong Tag Team Match Dorian Van Dux & Sean Legacy vs. BirthRight (Channing Lorenzo & Uriah Connors) (w/Arianna Grace, Charlie Dempsey & Lexis King) Last Man Standing Match Tony D'Angelo vs. Myles Borne"
+   "about": "Singles Match Montez Ford vs. Erik Singles Match Giulia vs. B Fab Singles Match Rey Fenix vs. Cruz Del Toro Singles Match Joe Hendry vs. Naraku"
   },
   {
    "id": "2624427",
@@ -79,7 +79,18 @@
    "city": "Chicago, Illinois",
    "country": "United States",
    "about": "WWE Women's Intercontinental Title Ladder Match (vacant) Lyra Valkyria vs. Lola Vice vs. ?? vs. ??? vs. ???"
+  },
+  {
+   "id": "2599798",
+   "league": "wwe",
+   "name": "SmackDown #1430",
+   "start": "2027-01-15T00:00:00Z",
+   "hasTime": true,
+   "venue": "Forest National",
+   "city": "Brüssel",
+   "country": "Belgium",
+   "about": null
   }
  ],
- "generated": "2026-12-31T17:32:46Z"
+ "generated": "2027-01-01T17:47:53Z"
 }
